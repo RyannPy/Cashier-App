@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+pydantic
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+pydantic
+passlib[bcrypt]
+bcrypt==3.2.2
+python-jose[cryptography]
+alembic
+fastapi-pagination
+python-multipart
+python-dotenv
